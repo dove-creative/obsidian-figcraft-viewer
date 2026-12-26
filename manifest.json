@@ -1,0 +1,10 @@
+{
+  "id": "figcraft-viewer",
+  "name": "FigCraft Viewer",
+  "version": "1.0.0",
+  "minAppVersion": "1.16.2",
+  "description": "View FigCraft design files and embed whole designs, frames, or selected areas in your notes.",
+  "author": "dove-creative",
+  "authorUrl": "https://github.com/dove-creative",
+  "isDesktopOnly": true
+}

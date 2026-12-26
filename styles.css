@@ -1,0 +1,133 @@
+.figcraft-view.view-content {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
+}
+
+.figcraft-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--size-2-2);
+  padding: var(--size-2-3) var(--size-4-2);
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.figcraft-toolbar select {
+  flex: 0 1 auto;
+  min-width: 7em;
+  max-width: 100%;
+}
+
+.figcraft-spacer {
+  flex: 1;
+}
+
+.figcraft-toolbar .figcraft-zoom {
+  min-width: 4.5em;
+  padding: 0 var(--size-4-1);
+  background: none;
+  box-shadow: none;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-muted);
+}
+
+.figcraft-stage {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  background: var(--background-secondary);
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+}
+
+.figcraft-stage.is-dragging {
+  cursor: grabbing;
+}
+
+.figcraft-stage.is-picking {
+  cursor: crosshair;
+}
+
+/* Three classes, to win over Obsidian's own `max-width: 100%` for images. */
+.figcraft-view .figcraft-stage .figcraft-picture {
+  position: absolute;
+  top: 0;
+  left: 0;
+  max-width: none;
+  background: white;
+  transform-origin: 0 0;
+}
+
+.figcraft-stage img:not([src]),
+.figcraft-embed img:not([src]) {
+  display: none;
+}
+
+.figcraft-marquee {
+  position: absolute;
+  border: 1px solid var(--interactive-accent);
+  background: hsla(var(--accent-h), var(--accent-s), var(--accent-l), 0.15);
+  pointer-events: none;
+}
+
+.figcraft-message {
+  padding: var(--size-4-2) var(--size-4-3);
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+}
+
+.figcraft-stage .figcraft-message {
+  position: absolute;
+  inset: auto 0 0 0;
+  background: var(--background-primary);
+  border-top: 1px solid var(--background-modifier-border);
+  pointer-events: none;
+}
+
+.figcraft-embed {
+  position: relative;
+  display: inline-block;
+  max-width: 100%;
+}
+
+.figcraft-embed img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  background: white;
+}
+
+.figcraft-embed-bar {
+  position: absolute;
+  top: var(--size-4-1);
+  right: var(--size-4-1);
+  display: flex;
+  gap: var(--size-2-1);
+  padding: var(--size-2-1);
+  border-radius: var(--radius-s);
+  background: var(--background-primary);
+  box-shadow: var(--shadow-s);
+  opacity: 0;
+  transition: opacity 100ms;
+}
+
+.figcraft-embed:hover .figcraft-embed-bar,
+.figcraft-embed-bar:focus-within {
+  opacity: 1;
+}
+
+@media (hover: none) {
+  .figcraft-embed-bar {
+    opacity: 1;
+  }
+}
+
+@media print {
+  .figcraft-embed-bar {
+    display: none;
+  }
+}
