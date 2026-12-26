@@ -54,6 +54,18 @@ Embedding relies on an Obsidian feature that isn't part of its public API. If an
 
 Copy `main.js`, `manifest.json`, and `styles.css` from the latest release to `<your vault>/.obsidian/plugins/figcraft-viewer/`, restart Obsidian, then turn on **FigCraft Viewer** under **Settings → Community plugins**.
 
+## Build and verify
+
+The source is `src/main.js`. `npm run build` checks it and copies it to `main.js`; there are no dependencies to install.
+
+Releases are built on GitHub from this repository and signed. To check that a file you downloaded came from here, use the GitHub CLI:
+
+```sh
+gh attestation verify main.js --repo dove-creative/obsidian-figcraft-viewer
+```
+
+This works for version 1.0.1 and later.
+
 ## License
 
 [MIT](LICENSE). The plugin contains no FigCraft code. FigCraft is a separate program with its own license.

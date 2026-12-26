@@ -1,0 +1,15 @@
+{
+  "name": "obsidian-figcraft-viewer",
+  "version": "1.0.1",
+  "private": true,
+  "description": "View and embed FigCraft design files in Obsidian.",
+  "license": "MIT",
+  "author": "dove-creative",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dove-creative/obsidian-figcraft-viewer.git"
+  },
+  "scripts": {
+    "build": "node build.mjs"
+  }
+}
