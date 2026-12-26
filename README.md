@@ -56,7 +56,7 @@ Copy `main.js`, `manifest.json`, and `styles.css` from the latest release to `<y
 
 ## Build and verify
 
-The source is `src/main.js`. `npm run build` checks it and copies it to `main.js`; there are no dependencies to install.
+The source is `src/main.js`. `npm run build` copies it to `main.js`; there are no dependencies to install.
 
 Releases are built on GitHub from this repository and signed. To check that a file you downloaded came from here, use the GitHub CLI:
 

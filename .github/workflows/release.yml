@@ -27,6 +27,7 @@ jobs:
       - name: Build
         run: |
           npm ci
+          node --check src/main.js
           npm run build
 
       - name: Attest the release files
