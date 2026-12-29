@@ -1,5 +1,10 @@
 # FigCraft Viewer
 
+> [!IMPORTANT]
+> FigCraft Viewer is now [Craft Design Viewer](https://community.obsidian.md/plugins/craft-design-viewer), which also opens VectorCraft files. This plugin gets no more updates.
+>
+> To move, turn FigCraft Viewer off, then install and turn on Craft Design Viewer. Your existing embeds keep working. If you had changed the plugin settings, set them again there.
+
 View [FigCraft](https://github.com/storytold/figcraft) design files (`.figcraft`) in Obsidian, and embed whole designs, single frames, or just the area you select in your notes.
 
 ![A note with two embedded areas of a design](images/embed.png)
